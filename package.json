@@ -19,7 +19,7 @@
         "qr-code-styling": "^1.9.2"
     },
     "devDependencies": {
-        "terser": "^5.31.6"
+        "terser": "^5.51.3"
     },
     "scripts": {
         "update": "cp node_modules/chroma-js/dist/chroma.min.cjs js/lib/chroma; cp node_modules/paper/dist/paper-core.min.js js/lib/paper; cp node_modules/qr-code-styling/lib/qr-code-styling.js js/lib/qr-code-styling;",
